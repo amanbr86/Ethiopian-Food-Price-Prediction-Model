@@ -1,0 +1,8 @@
+Ethiopian Food Price Prediction — Training Report
+==================================================
+
+Best model      : RandomForest
+Training rows   : —
+Test RMSE       : 1244.86 ETB
+Test MAE        : 668.40 ETB
+Test R²         : 0.8723
